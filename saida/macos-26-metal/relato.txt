@@ -1,0 +1,560 @@
+ProductName:		macOS
+ProductVersion:		26.7.3
+BuildVersion:		25G342
+3
+driver 
+  "LSEnvironment" => {
+    "GODOT_MTL_SHADER_LOAD_STRATEGY" => "lazy"
+  }
+  "LSMinimumSystemVersion" => "13.0"
+/Applications/Say Please.app: valid on disk
+/Applications/Say Please.app: satisfies its Designated Requirement
+codesign 0
+arm64
+baixou 92 s
+NOVO JOGO aos 129 s
+10 s: cpu  85.1 mem 693264 compilador 0.6 
+20 s: cpu   0.2 mem 489136 compilador 197.2 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+31 s: cpu   7.8 mem 514112 compilador 179.4 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+43 s: cpu   0.3 mem 535504 compilador 117.1 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+55 s: cpu  37.7 mem 564368 compilador 184 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+68 s: cpu  62.4 mem 688160 compilador 160.2 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+81 s: cpu  33.0 mem 763952 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+93 s: cpu   1.0 mem 960176 compilador 100 CARREGAMENTO (segundos): ABRINDO O MAPA 0.2, LEVANTANDO O TERRENO 10.0, ASSENTANDO O CHÃO 11.6, ACENDENDO O CÉU 0.3, ERGUENDO AS PAREDES 1.8, LIGANDO 
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+105 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.2, LEVANTANDO O TERRENO 10.0, ASSENTANDO O CHÃO 11.6, ACENDENDO O CÉU 0.3, ERGUENDO AS PAREDES 1.8, LIGANDO 
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+117 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.2, LEVANTANDO O TERRENO 10.0, ASSENTANDO O CHÃO 11.6, ACENDENDO O CÉU 0.3, ERGUENDO AS PAREDES 1.8, LIGANDO 
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+129 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.2, LEVANTANDO O TERRENO 10.0, ASSENTANDO O CHÃO 11.6, ACENDENDO O CÉU 0.3, ERGUENDO AS PAREDES 1.8, LIGANDO 
+142 s: cpu   7.0 mem 104480 compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.2, LEVANTANDO O TERRENO 10.0, ASSENTANDO O CHÃO 11.6, ACENDENDO O CÉU 0.3, ERGUENDO AS PAREDES 1.8, LIGANDO 
+169 s: cpu  77.5 mem 499952 compilador 0 
+181 s: cpu  37.9 mem 698048 compilador 0 MEMÓRIA cidade_grande: estava com 62 MB na placa e 0 no PC; limpou para 55 e 0; leu e ficou com 1012 e 0
+194 s: cpu  34.5 mem 797680 compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 3.5, ASSENTANDO O CHÃO 6.0, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.7, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+206 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 3.5, ASSENTANDO O CHÃO 6.0, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.7, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+218 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 3.5, ASSENTANDO O CHÃO 6.0, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.7, LIGANDO AS
+230 s: cpu  15.5 mem 118432 compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 3.5, ASSENTANDO O CHÃO 6.0, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.7, LIGANDO AS
+242 s: cpu  85.6 mem 504448 compilador 0 
+254 s: cpu  43.7 mem 876448 compilador 0 MEMÓRIA cidade_grande: estava com 62 MB na placa e 0 no PC; limpou para 55 e 0; leu e ficou com 1012 e 0
+267 s: cpu  34.3 mem 790816 compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.9, ASSENTANDO O CHÃO 6.3, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.8, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+278 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.9, ASSENTANDO O CHÃO 6.3, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.8, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+290 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.9, ASSENTANDO O CHÃO 6.3, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.8, LIGANDO AS
+303 s: cpu  14.2 mem 111280 compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.9, ASSENTANDO O CHÃO 6.3, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.8, LIGANDO AS
+315 s: cpu  82.4 mem 526896 compilador 0 
+327 s: cpu  46.9 mem 1182320 compilador 0 MEMÓRIA cidade_grande: estava com 62 MB na placa e 0 no PC; limpou para 55 e 0; leu e ficou com 1012 e 0
+339 s: cpu  36.1 mem 1453344 compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.4, LEVANTANDO O TERRENO 3.2, ASSENTANDO O CHÃO 5.0, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.8, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+351 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.4, LEVANTANDO O TERRENO 3.2, ASSENTANDO O CHÃO 5.0, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.8, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+363 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.4, LEVANTANDO O TERRENO 3.2, ASSENTANDO O CHÃO 5.0, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.8, LIGANDO AS
+375 s: cpu  13.1 mem 120288 compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.4, LEVANTANDO O TERRENO 3.2, ASSENTANDO O CHÃO 5.0, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.8, LIGANDO AS
+387 s: cpu  73.1 mem 528464 compilador 0 
+399 s: cpu  73.8 mem 1254544 compilador 0 MEMÓRIA cidade_grande: estava com 63 MB na placa e 0 no PC; limpou para 55 e 0; leu e ficou com 1013 e 0
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+413 s: cpu  mem  compilador 10.8 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.6, ASSENTANDO O CHÃO 4.0, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 1.0, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+425 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.6, ASSENTANDO O CHÃO 4.0, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 1.0, LIGANDO AS
+437 s: cpu  26.4 mem 116480 compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.6, ASSENTANDO O CHÃO 4.0, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 1.0, LIGANDO AS
+449 s: cpu  84.0 mem 545952 compilador 0 
+461 s: cpu  82.9 mem 1397088 compilador 0 MEMÓRIA cidade_grande: estava com 62 MB na placa e 0 no PC; limpou para 55 e 0; leu e ficou com 1012 e 0
+473 s: cpu  44.4 mem 1460832 compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+485 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+495 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+506 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+516 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+526 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+537 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+547 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+557 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+568 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+578 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+588 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+599 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+609 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+620 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+630 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+640 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+651 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+661 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+671 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+682 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+692 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+702 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+712 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+723 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+733 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+743 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+753 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+764 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+ps: option requires an argument -- p
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+774 s: cpu  mem  compilador 0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS
+=== quadros da primeira
+monitor 60.00 Hz, sincronia 1, janela (1024, 647) modo 2, gráfico alto
+segundo | fps | pior ms | pulou | placa ms media e pior | desenho cpu ms | calculo ms | fisica ms | andou m | mechas | alerta | pecas na tela | triangulos | entrega pior ms | desenhos novos
+MEMÓRIA cidade_grande: estava com 62 MB na placa e 0 no PC; limpou para 55 e 0; leu e ficou com 1012 e 0
+CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS LUZES 0.2, TRAÇANDO OS CAMINHOS 0.2, CARREGANDO O REATOR 0.1, PENDURANDO A RODA-GIGANTE 0.1, ESPALHANDO CARROS E GENTE 0.7, ESCUTANDO O RÁDIO DELAS 0.5
+=== da segunda
+monitor 60.00 Hz, sincronia 1, janela (1024, 647) modo 2, gráfico alto
+segundo | fps | pior ms | pulou | placa ms media e pior | desenho cpu ms | calculo ms | fisica ms | andou m | mechas | alerta | pecas na tela | triangulos | entrega pior ms | desenhos novos
+MEMÓRIA cidade_grande: estava com 62 MB na placa e 0 no PC; limpou para 55 e 0; leu e ficou com 1012 e 0
+CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS LUZES 0.2, TRAÇANDO OS CAMINHOS 0.2, CARREGANDO O REATOR 0.1, PENDURANDO A RODA-GIGANTE 0.1, ESPALHANDO CARROS E GENTE 0.7, ESCUTANDO O RÁDIO DELAS 0.5
+...
+monitor 60.00 Hz, sincronia 1, janela (1024, 647) modo 2, gráfico alto
+segundo | fps | pior ms | pulou | placa ms media e pior | desenho cpu ms | calculo ms | fisica ms | andou m | mechas | alerta | pecas na tela | triangulos | entrega pior ms | desenhos novos
+MEMÓRIA cidade_grande: estava com 62 MB na placa e 0 no PC; limpou para 55 e 0; leu e ficou com 1012 e 0
+CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS LUZES 0.2, TRAÇANDO OS CAMINHOS 0.2, CARREGANDO O REATOR 0.1, PENDURANDO A RODA-GIGANTE 0.1, ESPALHANDO CARROS E GENTE 0.7, ESCUTANDO O RÁDIO DELAS 0
+=== log
+--- /Users/runner/Library/Application Support/Godot/app_userdata/Say Please teste/logs/godot.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Metal 4.0 - Forward+ - Using Device #0: Apple - Apple Paravirtual device (Apple5)
+TERRAIN3D 384 x 384 pontos em 1408 ms
+CIDADE fora: 232 casas, 782 ms
+CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.5, ASSENTANDO O CHÃO 3.6, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.6, LIGANDO AS LUZES 0.2, TRAÇANDO OS CAMINHOS 0.2, CARREGANDO O REATOR 0.1, PENDURANDO A RODA-GIGANTE 0.1, ESPALHANDO CARRO
+ERROR: Format 'R32_Uint' does not support usage as atomic storage image.
+ERROR: Attempted to name invalid ID: 0
+ERROR: Parameter "src_tex" is null.
+ERROR: Image (binding: 17) should provide one ID referencing a texture (IDs provided: 0).
+ERROR: Parameter "uniform_set" is null.
+--- /Users/runner/Library/Application Support/Godot/app_userdata/Say Please teste/logs/godot2026-12-31T13.53.40.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Metal 4.0 - Forward+ - Using Device #0: Apple - Apple Paravirtual device (Apple5)
+TERRAIN3D 384 x 384 pontos em 1771 ms
+CIDADE fora: 232 casas, 1500 ms
+CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 3.5, ASSENTANDO O CHÃO 6.0, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.7, LIGANDO AS LUZES 0.2, TRAÇANDO OS CAMINHOS 0.3, CARREGANDO O REATOR 0.1, PENDURANDO A RODA-GIGANTE 0.1, ESPALHANDO CARRO
+ERROR: Format 'R32_Uint' does not support usage as atomic storage image.
+ERROR: Attempted to name invalid ID: 0
+ERROR: Parameter "src_tex" is null.
+ERROR: Image (binding: 17) should provide one ID referencing a texture (IDs provided: 0).
+ERROR: Parameter "uniform_set" is null.
+--- /Users/runner/Library/Application Support/Godot/app_userdata/Say Please teste/logs/godot2026-12-31T13.54.52.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Metal 4.0 - Forward+ - Using Device #0: Apple - Apple Paravirtual device (Apple5)
+TERRAIN3D 384 x 384 pontos em 1618 ms
+CIDADE fora: 232 casas, 1000 ms
+CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.9, ASSENTANDO O CHÃO 6.3, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.8, LIGANDO AS LUZES 0.2, TRAÇANDO OS CAMINHOS 0.3, CARREGANDO O REATOR 0.1, PENDURANDO A RODA-GIGANTE 0.1, ESPALHANDO CARRO
+ERROR: Format 'R32_Uint' does not support usage as atomic storage image.
+ERROR: Attempted to name invalid ID: 0
+ERROR: Parameter "src_tex" is null.
+ERROR: Image (binding: 17) should provide one ID referencing a texture (IDs provided: 0).
+ERROR: Parameter "uniform_set" is null.
+--- /Users/runner/Library/Application Support/Godot/app_userdata/Say Please teste/logs/godot2026-12-31T13.56.05.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Metal 4.0 - Forward+ - Using Device #0: Apple - Apple Paravirtual device (Apple5)
+TERRAIN3D 384 x 384 pontos em 1838 ms
+CIDADE fora: 232 casas, 1059 ms
+CARREGAMENTO (segundos): ABRINDO O MAPA 0.4, LEVANTANDO O TERRENO 3.2, ASSENTANDO O CHÃO 5.0, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 0.8, LIGANDO AS LUZES 0.3, TRAÇANDO OS CAMINHOS 0.2, CARREGANDO O REATOR 0.1, PENDURANDO A RODA-GIGANTE 0.0, ESPALHANDO CARRO
+ERROR: Format 'R32_Uint' does not support usage as atomic storage image.
+ERROR: Attempted to name invalid ID: 0
+ERROR: Parameter "src_tex" is null.
+ERROR: Image (binding: 17) should provide one ID referencing a texture (IDs provided: 0).
+ERROR: Parameter "uniform_set" is null.
+--- /Users/runner/Library/Application Support/Godot/app_userdata/Say Please teste/logs/godot2026-12-31T13.57.06.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Metal 4.0 - Forward+ - Using Device #0: Apple - Apple Paravirtual device (Apple5)
+TERRAIN3D 384 x 384 pontos em 1461 ms
+CIDADE fora: 232 casas, 945 ms
+CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 2.6, ASSENTANDO O CHÃO 4.0, ACENDENDO O CÉU 0.0, ERGUENDO AS PAREDES 1.0, LIGANDO AS LUZES 0.2, TRAÇANDO OS CAMINHOS 0.2, CARREGANDO O REATOR 0.2, PENDURANDO A RODA-GIGANTE 0.1, ESPALHANDO CARRO
+ERROR: Format 'R32_Uint' does not support usage as atomic storage image.
+ERROR: Attempted to name invalid ID: 0
+ERROR: Parameter "src_tex" is null.
+ERROR: Image (binding: 17) should provide one ID referencing a texture (IDs provided: 0).
+ERROR: Parameter "uniform_set" is null.
+Say Please-2026-12-31-135202.ips
+Say Please-2026-12-31-135331.ips
+Say Please-2026-12-31-135442.ips
+Say Please-2026-12-31-135553.ips
+Say Please-2026-12-31-135703.ips
+Say Please-2026-12-31-135803.ips
+FIM 904
