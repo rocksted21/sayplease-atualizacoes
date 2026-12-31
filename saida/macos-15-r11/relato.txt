@@ -1,0 +1,141 @@
+ProductName:		macOS
+ProductVersion:		15.8.3
+BuildVersion:		24H241
+hdiutil: verify: checksum of "SayPlease.dmg" is VALID
+expected   CRC32 $81DF2980
+/dev/disk5          	                               	/Volumes/Say Please
+attach 0
+total 3808
+drwxr-xr-x@ 7 runner  staff      238 Dec 31 06:53 .
+drwxr-xr-x  4 root    wheel      128 Dec 31 15:26 ..
+drwxr-xr-x@ 3 runner  staff      102 Dec 31 06:53 .background
+-rw-r--r--@ 1 runner  staff    16388 Dec 31 06:53 .DS_Store
+-rw-r--r--@ 1 runner  staff  1924797 Dec 31 06:53 .VolumeIcon.icns
+lrwxr-xr-x  1 runner  staff       13 Dec 31 06:53 Applications -> /Applications
+drwxr-xr-x  3 runner  staff      102 Dec 31 06:53 Say Please.app
+/Applications/Say Please.app: valid on disk
+/Applications/Say Please.app: satisfies its Designated Requirement
+codesign 0
+arm64
+baixou em 47 s: /Users/runner/Library/Application Support/Godot/app_userdata/Arena Mecha/jogo/estado.json
+NOVO JOGO
+11 s: cpu  97.0 
+23 s: cpu  60.0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 57 e 0; leu e ficou com 1014 e 0
+34 s: cpu   2.2 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 57 e 0; leu e ficou com 1014 e 0
+44 s: cpu  49.4 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 57 e 0; leu e ficou com 1014 e 0
+55 s: cpu  64.4 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 57 e 0; leu e ficou com 1014 e 0
+66 s: cpu  11.1 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 57 e 0; leu e ficou com 1014 e 0
+76 s: cpu  27.9 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 6.8, ASSENTANDO O CHÃO 9.2, ACENDENDO O CÉU 0.3, ERGUENDO AS PAREDES 1.5, LIGANDO AS
+90 s: cpu   0.0 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 6.8, ASSENTANDO O CHÃO 9.2, ACENDENDO O CÉU 0.3, ERGUENDO AS PAREDES 1.5, LIGANDO AS
+111 s: cpu  20.6 CARREGAMENTO (segundos): ABRINDO O MAPA 0.3, LEVANTANDO O TERRENO 6.8, ASSENTANDO O CHÃO 9.2, ACENDENDO O CÉU 0.3, ERGUENDO AS PAREDES 1.5, LIGANDO AS
+124 s: cpu   2.2 ENSAIO: 258 cenas, 229 desenhos novos, 36905 ms, tipos [116, 181, 3, 241]
+137 s: cpu   2.4 ENSAIO: 258 cenas, 229 desenhos novos, 36905 ms, tipos [116, 181, 3, 241]
+155 s: cpu  54.8 186 | 60 | 22.1 | 0 | 0.0 0.0 | 2.0 | 19.9 | 3.0 | 0.0 | 8 | 0 | 395 | 995658 | 18.4 | 0
+172 s: cpu  44.2 202 | 60 | 70.1 | 3 | 0.0 0.0 | 1.5 | 23.2 | 0.1 | 0.0 | 8 | 0 | 417 | 998116 | 68.4 | 0
+189 s: cpu  60.3 220 | 54 | 49.1 | 9 | 0.0 0.0 | 2.1 | 46.8 | 4.4 | 0.0 | 9 | 0 | 384 | 946812 | 42.4 | 0
+206 s: cpu  39.4 237 | 56 | 54.5 | 2 | 0.0 0.0 | 1.7 | 54.1 | 0.2 | 0.0 | 9 | 0 | 406 | 949270 | 53.3 | 0
+223 s: cpu  60.6 254 | 51 | 97.3 | 13 | 0.0 0.0 | 1.7 | 45.1 | 3.8 | 0.0 | 9 | 0 | 413 | 992411 | 76.7 | 0
+240 s: cpu  43.7 271 | 59 | 22.0 | 0 | 0.0 0.0 | 1.8 | 56.0 | 0.1 | 0.0 | 9 | 0 | 435 | 994869 | 20.8 | 0
+258 s: cpu  70.9 289 | 49 | 65.6 | 4 | 0.0 0.0 | 2.3 | 57.6 | 9.3 | 0.0 | 13 | 4 | 440 | 1084579 | 56.4 | 0
+274 s: cpu  40.7 306 | 59 | 32.4 | 1 | 0.0 0.0 | 1.8 | 32.1 | 0.3 | 0.0 | 13 | 4 | 466 | 1087137 | 30.4 | 0
+291 s: cpu  73.1 322 | 56 | 40.5 | 8 | 0.0 0.0 | 2.1 | 29.4 | 7.3 | 0.0 | 17 | 4 | 505 | 1315873 | 24.7 | 0
+309 s: cpu  45.5 340 | 59 | 19.3 | 0 | 0.0 0.0 | 1.5 | 34.9 | 0.2 | 0.0 | 17 | 4 | 524 | 1306248 | 18.4 | 0
+326 s: cpu  70.7 357 | 56 | 36.3 | 3 | 0.0 0.0 | 1.9 | 29.6 | 8.8 | 0.0 | 20 | 5 | 513 | 1387486 | 26.4 | 0
+=== quadros
+295 | 60 | 23.3 | 0 | 0.0 0.0 | 1.6 | 22.9 | 0.2 | 0.0 | 13 | 4 | 466 | 1087137 | 20.3 | 0
+296 | 60 | 21.2 | 0 | 0.0 0.0 | 1.6 | 20.6 | 0.1 | 0.0 | 13 | 4 | 466 | 1087137 | 19.6 | 0
+297 | 60 | 32.0 | 2 | 0.0 0.0 | 1.6 | 30.6 | 0.2 | 0.0 | 13 | 4 | 466 | 1087137 | 28.2 | 0
+298 | 59 | 30.6 | 2 | 0.0 0.0 | 1.6 | 28.1 | 0.1 | 0.0 | 13 | 4 | 466 | 1087137 | 29.0 | 0
+299 | 59 | 19.9 | 0 | 0.0 0.0 | 1.6 | 30.3 | 0.2 | 0.0 | 13 | 4 | 466 | 1087137 | 18.4 | 0
+300 | 60 | 22.6 | 0 | 0.0 0.0 | 1.4 | 20.9 | 0.1 | 0.0 | 13 | 4 | 466 | 1087137 | 21.1 | 0
+301 | 60 | 17.8 | 0 | 0.0 0.0 | 1.6 | 22.1 | 0.3 | 0.0 | 13 | 4 | 466 | 1087137 | 16.4 | 0
+302 | 58 | 32.1 | 4 | 0.0 0.0 | 1.6 | 31.9 | 0.3 | 0.0 | 13 | 4 | 466 | 1087137 | 29.4 | 0
+303 | 60 | 19.1 | 0 | 0.0 0.0 | 1.6 | 22.4 | 0.2 | 0.0 | 13 | 4 | 466 | 1087137 | 17.5 | 0
+304 | 59 | 42.8 | 1 | 0.0 0.0 | 1.8 | 42.6 | 0.2 | 0.0 | 13 | 4 | 466 | 1087137 | 37.8 | 0
+305 | 60 | 24.4 | 0 | 0.0 0.0 | 1.7 | 24.5 | 0.1 | 0.0 | 13 | 4 | 466 | 1087137 | 21.3 | 0
+306 | 59 | 32.4 | 1 | 0.0 0.0 | 1.8 | 32.1 | 0.3 | 0.0 | 13 | 4 | 466 | 1087137 | 30.4 | 0
+TRAVOU no segundo 306: 156 ms; placa 0.0; entrega 19.7; física 0.3; desenhos novos 0 (malha, cena, NA HORA, reforço: [116, 182, 3, 241]); nasceu {  }
+307 | 51 | 156.0 | 4 | 0.0 0.0 | 1.9 | 21.2 | 12.5 | 0.0 | 13 | 4 | 444 | 1084673 | 21.2 | 0
+TRAVOU no segundo 307: 333 ms; placa 0.0; entrega 314.8; física 12.5; desenhos novos 0 (malha, cena, NA HORA, reforço: [116, 182, 3, 241]); nasceu { "MeshInstance3D brilho.gdshader em @Node3D@15759": 1, "MeshInstance3D tiro.gdshader em @Node3D@15759": 1, "GPUParticles3D  em @Node3D@58": 1, "MeshInstance3D energia.gdshader em @Node3D@58": 4 }
+308 | 40 | 333.2 | 4 | 0.0 0.0 | 2.2 | 316.5 | 7.2 | 0.0 | 13 | 4 | 445 | 1108579 | 314.8 | 0
+309 | 59 | 32.6 | 6 | 0.0 0.0 | 2.0 | 25.8 | 6.9 | 0.0 | 13 | 4 | 447 | 1108761 | 22.9 | 0
+310 | 58 | 43.8 | 6 | 0.0 0.0 | 2.4 | 22.2 | 6.1 | 3.8 | 13 | 3 | 471 | 1219597 | 17.6 | 0
+311 | 42 | 43.2 | 29 | 0.0 0.0 | 1.2 | 31.5 | 12.1 | 5.6 | 16 | 6 | 538 | 1387627 | 29.1 | 0
+312 | 30 | 61.4 | 27 | 0.0 0.0 | 2.7 | 35.0 | 7.2 | 4.2 | 16 | 6 | 530 | 1376973 | 31.8 | 0
+313 | 28 | 61.8 | 23 | 0.0 0.0 | 3.5 | 40.5 | 20.1 | 5.9 | 16 | 6 | 509 | 1330047 | 37.2 | 0
+314 | 30 | 50.2 | 27 | 0.0 0.0 | 2.3 | 42.2 | 9.9 | 0.0 | 16 | 6 | 505 | 1316056 | 39.7 | 0
+315 | 30 | 40.1 | 30 | 0.0 0.0 | 1.8 | 32.5 | 6.6 | 0.0 | 16 | 6 | 502 | 1315873 | 29.1 | 0
+316 | 29 | 39.2 | 31 | 0.0 0.0 | 1.9 | 31.7 | 5.8 | 0.0 | 16 | 6 | 503 | 1315873 | 27.8 | 0
+317 | 35 | 37.4 | 7 | 0.0 0.0 | 3.3 | 31.3 | 6.9 | 0.0 | 16 | 6 | 505 | 1315906 | 29.0 | 0
+318 | 56 | 35.4 | 11 | 0.0 0.0 | 2.1 | 27.0 | 6.6 | 0.0 | 16 | 6 | 505 | 1315905 | 25.2 | 0
+319 | 48 | 43.4 | 9 | 0.0 0.0 | 2.5 | 28.1 | 11.8 | 0.0 | 17 | 6 | 505 | 1315897 | 22.2 | 0
+320 | 49 | 80.9 | 10 | 0.0 0.0 | 2.1 | 28.6 | 9.1 | 0.0 | 17 | 6 | 505 | 1315896 | 59.0 | 0
+321 | 46 | 44.5 | 2 | 0.0 0.0 | 2.5 | 61.3 | 8.9 | 0.0 | 17 | 4 | 505 | 1315867 | 27.7 | 0
+322 | 56 | 40.5 | 8 | 0.0 0.0 | 2.1 | 29.4 | 7.3 | 0.0 | 17 | 4 | 505 | 1315873 | 24.7 | 0
+323 | 52 | 69.9 | 6 | 0.0 0.0 | 2.2 | 30.1 | 8.5 | 0.0 | 17 | 4 | 524 | 1306248 | 28.6 | 0
+324 | 53 | 45.1 | 2 | 0.0 0.0 | 2.1 | 31.6 | 5.9 | 0.0 | 17 | 4 | 524 | 1306248 | 42.8 | 0
+325 | 58 | 20.8 | 0 | 0.0 0.0 | 1.6 | 44.8 | 0.2 | 0.0 | 17 | 4 | 524 | 1306248 | 18.3 | 0
+326 | 59 | 26.3 | 1 | 0.0 0.0 | 1.5 | 10.7 | 0.2 | 0.0 | 17 | 4 | 524 | 1306248 | 24.7 | 0
+327 | 59 | 27.0 | 2 | 0.0 0.0 | 1.6 | 26.3 | 0.5 | 0.0 | 17 | 4 | 524 | 1306248 | 23.7 | 0
+328 | 59 | 34.0 | 2 | 0.0 0.0 | 1.3 | 24.5 | 0.3 | 0.0 | 17 | 4 | 524 | 1306248 | 30.9 | 0
+329 | 58 | 30.3 | 4 | 0.0 0.0 | 1.7 | 33.4 | 0.2 | 0.0 | 17 | 4 | 524 | 1306248 | 29.1 | 0
+330 | 59 | 19.6 | 0 | 0.0 0.0 | 1.5 | 29.1 | 0.4 | 0.0 | 17 | 4 | 524 | 1306248 | 10.2 | 0
+331 | 59 | 53.2 | 3 | 0.0 0.0 | 1.5 | 11.6 | 0.2 | 0.0 | 17 | 4 | 524 | 1306248 | 51.2 | 0
+332 | 53 | 66.3 | 17 | 0.0 0.0 | 1.8 | 52.7 | 0.2 | 0.0 | 17 | 4 | 524 | 1306248 | 59.5 | 0
+333 | 40 | 40.9 | 5 | 0.0 0.0 | 3.2 | 66.1 | 0.8 | 0.0 | 17 | 4 | 524 | 1306248 | 38.3 | 0
+334 | 56 | 28.8 | 3 | 0.0 0.0 | 2.0 | 40.6 | 0.2 | 0.0 | 17 | 4 | 524 | 1306248 | 26.3 | 0
+335 | 58 | 19.7 | 0 | 0.0 0.0 | 1.6 | 28.4 | 0.3 | 0.0 | 17 | 4 | 524 | 1306248 | 17.7 | 0
+336 | 59 | 19.7 | 0 | 0.0 0.0 | 1.6 | 19.5 | 0.1 | 0.0 | 17 | 4 | 524 | 1306248 | 7.1 | 0
+337 | 59 | 18.5 | 0 | 0.0 0.0 | 1.7 | 16.8 | 0.1 | 0.0 | 17 | 4 | 524 | 1306248 | 16.1 | 0
+338 | 59 | 38.0 | 1 | 0.0 0.0 | 1.6 | 37.7 | 0.2 | 0.0 | 17 | 4 | 524 | 1306248 | 37.0 | 0
+339 | 58 | 35.3 | 1 | 0.0 0.0 | 1.5 | 20.1 | 0.2 | 0.0 | 17 | 4 | 524 | 1306248 | 33.8 | 0
+340 | 59 | 19.3 | 0 | 0.0 0.0 | 1.5 | 34.9 | 0.2 | 0.0 | 17 | 4 | 524 | 1306248 | 18.4 | 0
+TRAVOU no segundo 341: 156 ms; placa 0.0; entrega 48.9; física 0.4; desenhos novos 0 (malha, cena, NA HORA, reforço: [116, 182, 3, 241]); nasceu { "MeshInstance3D brilho.gdshader em @Node3D@17269": 1, "MeshInstance3D tiro.gdshader em @Node3D@17269": 1 }
+341 | 59 | 155.6 | 3 | 0.0 0.0 | 1.6 | 19.2 | 0.4 | 0.0 | 17 | 4 | 502 | 1303790 | 48.9 | 0
+342 | 49 | 34.0 | 1 | 0.0 0.0 | 2.2 | 50.6 | 10.5 | 0.0 | 17 | 4 | 502 | 1303786 | 25.9 | 0
+343 | 59 | 52.1 | 4 | 0.0 0.0 | 2.0 | 29.3 | 5.9 | 0.0 | 17 | 4 | 502 | 1303790 | 41.7 | 0
+344 | 55 | 55.5 | 8 | 0.0 0.0 | 2.1 | 42.8 | 6.9 | 4.3 | 17 | 4 | 521 | 1319283 | 43.5 | 0
+346 | 53 | 39.2 | 5 | 0.0 0.0 | 1.9 | 45.1 | 5.8 | 5.5 | 17 | 4 | 550 | 1352550 | 26.1 | 0
+347 | 55 | 45.5 | 6 | 0.0 0.0 | 2.0 | 28.3 | 5.8 | 4.1 | 17 | 4 | 541 | 1388158 | 32.7 | 0
+FÔLEGO: trancos por segundo normal 4.8, com folga 27.6, caixa 8.0, livre 4.8; ficou no jeito "normal"
+348 | 52 | 43.6 | 7 | 0.0 0.0 | 1.9 | 30.5 | 8.3 | 6.6 | 17 | 3 | 512 | 1375050 | 30.7 | 0
+349 | 59 | 37.0 | 1 | 0.0 0.0 | 1.6 | 28.6 | 7.1 | 0.3 | 20 | 6 | 510 | 1374914 | 24.9 | 0
+350 | 59 | 32.5 | 2 | 0.0 0.0 | 1.6 | 24.2 | 17.9 | 0.0 | 20 | 5 | 513 | 1375822 | 20.4 | 0
+351 | 59 | 25.3 | 1 | 0.0 0.0 | 1.7 | 21.7 | 4.8 | 0.0 | 20 | 5 | 511 | 1374850 | 18.8 | 0
+352 | 60 | 19.4 | 0 | 0.0 0.0 | 1.8 | 17.1 | 4.5 | 0.0 | 20 | 5 | 511 | 1374850 | 13.3 | 0
+353 | 59 | 37.2 | 1 | 0.0 0.0 | 1.7 | 30.0 | 4.8 | 0.0 | 20 | 5 | 511 | 1374850 | 26.2 | 0
+354 | 60 | 21.6 | 0 | 0.0 0.0 | 1.6 | 17.5 | 5.9 | 0.0 | 20 | 5 | 513 | 1387396 | 14.5 | 0
+355 | 60 | 18.7 | 0 | 0.0 0.0 | 1.5 | 14.9 | 4.3 | 0.0 | 20 | 5 | 513 | 1387485 | 13.0 | 0
+356 | 56 | 46.5 | 3 | 0.0 0.0 | 1.9 | 38.4 | 6.4 | 0.0 | 20 | 5 | 513 | 1387485 | 36.7 | 0
+357 | 56 | 36.3 | 3 | 0.0 0.0 | 1.9 | 29.6 | 8.8 | 0.0 | 20 | 5 | 513 | 1387486 | 26.4 | 0
+358 | 59 | 36.1 | 5 | 0.0 0.0 | 1.6 | 28.5 | 5.3 | 0.0 | 20 | 5 | 515 | 1387482 | 25.4 | 0
+359 | 56 | 39.9 | 4 | 0.0 0.0 | 1.9 | 32.9 | 5.3 | 5.6 | 20 | 5 | 522 | 1405932 | 30.7 | 0
+360 | 55 | 53.7 | 5 | 0.0 0.0 | 2.0 | 44.6 | 5.8 | 3.2 | 20 | 5 | 535 | 1393738 | 41.1 | 0
+361 | 52 | 36.4 | 14 | 0.0 0.0 | 2.1 | 29.0 | 5.7 | 3.6 | 20 | 5 | 527 | 1407522 | 25.3 | 0
+=== log
+--- /Users/runner/Library/Application Support/Godot/app_userdata/Arena Mecha/logs/godot.log
+--- /Users/runner/Library/Application Support/Godot/app_userdata/Arena Mecha/logs/godot2026-12-31T15.27.27.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Metal 3.2 - Forward+ - Using Device #0: Apple - Apple Paravirtual device (Apple5)
+ERROR: Attempt to open script 'res://scripts/nucleo/entrada.gd' resulted in error 'File not found'.
+   at: load_source_code (modules/gdscript/gdscript.cpp:1152)
+ERROR: Failed loading resource: res://scripts/nucleo/entrada.gd.
+   at: _load (core/io/resource_loader.cpp:317)
+ERROR: Failed to instantiate an autoload, can't load from path: res://scripts/nucleo/entrada.gd.
+   at: start (main/main.cpp:4579)
+ERROR: Attempt to open script 'res://scripts/nucleo/progresso.gd' resulted in error 'File not found'.
+ERROR: Failed loading resource: res://scripts/nucleo/progresso.gd.
+ERROR: Failed to instantiate an autoload, can't load from path: res://scripts/nucleo/progresso.gd.
+ERROR: Attempt to open script 'res://scripts/rede/rede.gd' resulted in error 'File not found'.
+ERROR: Failed loading resource: res://scripts/rede/rede.gd.
+ERROR: Failed to instantiate an autoload, can't load from path: res://scripts/rede/rede.gd.
+ERROR: Attempt to open script 'res://scripts/visual/som.gd' resulted in error 'File not found'.
+ERROR: Failed loading resource: res://scripts/visual/som.gd.
+ERROR: Failed to instantiate an autoload, can't load from path: res://scripts/visual/som.gd.
+ERROR: Attempt to open script 'res://scripts/visual/encaixes.gd' resulted in error 'File not found'.
+ERROR: Failed loading resource: res://scripts/visual/encaixes.gd.
+ERROR: Failed to instantiate an autoload, can't load from path: res://scripts/visual/encaixes.gd.
+ERROR: Attempt to open script 'res://scripts/visual/efeitos.gd' resulted in error 'File not found'.
+ERROR: Failed loading resource: res://scripts/visual/efeitos.gd.
+ERROR: Failed to instantiate an autoload, can't load from path: res://scripts/visual/efeitos.gd.
+FIM 426
