@@ -1,0 +1,69 @@
+ProductName:		macOS
+ProductVersion:		15.8.3
+BuildVersion:		24H241
+3
+driver 
+  "LSEnvironment" => {
+    "GODOT_MTL_SHADER_LOAD_STRATEGY" => "lazy"
+  }
+  "LSMinimumSystemVersion" => "13.0"
+/Applications/Say Please.app: valid on disk
+/Applications/Say Please.app: satisfies its Designated Requirement
+codesign 0
+arm64
+baixou 99 s
+NOVO JOGO aos 136 s
+21 s: cpu  30.7 mem 721760 compilador 231.5 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+42 s: cpu   0.0 mem 757936 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+61 s: cpu   0.0 mem 740320 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+81 s: cpu   0.0 mem 740736 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+101 s: cpu   0.0 mem 741168 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+148 s: cpu   0.0 mem 320432 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+168 s: cpu   0.1 mem 320512 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+188 s: cpu   0.1 mem 320976 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+208 s: cpu   0.0 mem 321408 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+229 s: cpu   0.0 mem 308592 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+249 s: cpu   0.1 mem 164432 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+269 s: cpu   0.0 mem 164464 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+289 s: cpu   0.0 mem 164448 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+309 s: cpu   0.0 mem 164496 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+329 s: cpu   0.0 mem 164512 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+349 s: cpu   0.1 mem 164528 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+369 s: cpu   0.1 mem 164576 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+389 s: cpu   0.3 mem 164672 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+409 s: cpu   0.0 mem 164976 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+429 s: cpu   0.0 mem 165008 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+453 s: cpu   0.0 mem 165040 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+473 s: cpu   0.0 mem 165056 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+493 s: cpu   0.0 mem 165056 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+513 s: cpu   0.0 mem 165104 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+533 s: cpu   0.1 mem 165104 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+553 s: cpu   0.0 mem 165136 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+573 s: cpu   0.0 mem 165136 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+593 s: cpu   0.0 mem 165152 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+612 s: cpu   0.0 mem 165168 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+632 s: cpu   0.1 mem 165184 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+652 s: cpu   0.1 mem 165184 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+672 s: cpu   0.0 mem 165216 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+692 s: cpu   0.0 mem 165280 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+712 s: cpu   0.0 mem 165360 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+732 s: cpu   0.1 mem 165504 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+752 s: cpu   0.0 mem 165536 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+772 s: cpu   0.0 mem 165568 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+792 s: cpu   0.0 mem 165584 compilador 0 MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+=== quadros
+monitor 60.00 Hz, sincronia 1, janela (1024, 656) modo 2, gráfico alto
+segundo | fps | pior ms | pulou | placa ms media e pior | desenho cpu ms | calculo ms | fisica ms | andou m | mechas | alerta | pecas na tela | triangulos | entrega pior ms | desenhos novos
+MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+...
+monitor 60.00 Hz, sincronia 1, janela (1024, 656) modo 2, gráfico alto
+segundo | fps | pior ms | pulou | placa ms media e pior | desenho cpu ms | calculo ms | fisica ms | andou m | mechas | alerta | pecas na tela | triangulos | entrega pior ms | desenhos novos
+MEMÓRIA cidade_grande: estava com 65 MB na placa e 0 no PC; limpou para 58 e 0; leu e ficou com 1014 e 0
+=== log
+--- /Users/runner/Library/Application Support/Godot/app_userdata/Say Please teste/logs/godot.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Metal 3.2 - Forward+ - Using Device #0: Apple - Apple Paravirtual device (Apple5)
+--- /Users/runner/Library/Application Support/Godot/app_userdata/Say Please teste/logs/godot2026-12-31T13.27.04.log
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Metal 3.2 - Forward+ - Using Device #0: Apple - Apple Paravirtual device (Apple5)
+FIM 928
