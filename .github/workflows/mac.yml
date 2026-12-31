@@ -1,0 +1,26 @@
+name: teste do mac
+on:
+  push:
+    branches: [teste-mac]
+    paths: ['.github/workflows/mac.yml', 'mac.sh', 'SayPlease.dmg', 'mac-teste.zip']
+permissions:
+  contents: write
+jobs:
+  mac:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, macos-26, macos-15-intel]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash mac.sh "${{ matrix.os }}"
+      - if: always()
+        run: |
+          git config user.name teste-mac
+          git config user.email teste-mac@users.noreply.github.com
+          git add -A saida
+          git commit -q -m "saida ${{ matrix.os }}" || exit 0
+          for i in 1 2 3 4 5 6; do git push -q origin HEAD:teste-mac && exit 0; git pull -q --rebase origin teste-mac; sleep $((RANDOM % 6 + 2)); done
+          exit 1
