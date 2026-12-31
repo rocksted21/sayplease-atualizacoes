@@ -11,15 +11,13 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {os: macos-15, papel: jogador, placa: vulkan}
-          - {os: macos-15, papel: cidade, placa: vulkan}
-          - {os: macos-15, papel: cidade, placa: metal}
-          - {os: macos-15-intel, papel: jogador, placa: vulkan}
+          - {os: macos-15, placa: metal}
+          - {os: macos-26, placa: vulkan}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-      - run: bash mac.sh "${{ matrix.os }}" "${{ matrix.papel }}" "${{ matrix.placa }}"
+      - run: bash mac.sh "${{ matrix.os }}" "${{ matrix.placa }}"
       - if: always()
         run: |
           git config user.name teste-mac
