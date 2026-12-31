@@ -1,5 +1,5 @@
 #!/bin/bash
-# rodada final 2: o DMG de verdade, com o jogo de verdade que está no ar. $1 sistema, $2 pasta de saída
+# rodada final 3: o DMG de verdade, com o jogo de verdade que está no ar. $1 sistema, $2 pasta de saída
 S="$PWD/saida/$2"; mkdir -p "$S"; exec > "$S/relato.txt" 2>&1
 APOIO="$HOME/Library/Application Support/Godot/app_userdata/Arena Mecha"; A="/Applications/Say Please.app"
 foto() { screencapture -x "$S/$1.png" && sips -Z 1280 -s format jpeg -s formatOptions 70 "$S/$1.png" --out "$S/$1.jpg" >/dev/null 2>&1; rm -f "$S/$1.png"; }

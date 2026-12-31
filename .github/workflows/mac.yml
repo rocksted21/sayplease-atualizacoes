@@ -12,6 +12,7 @@ jobs:
       matrix:
         include:
           - {os: macos-15, placa: metal}
+          - {os: macos-14, placa: metal}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 25
     steps:
