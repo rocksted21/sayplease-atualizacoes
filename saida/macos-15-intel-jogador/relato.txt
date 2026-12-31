@@ -1,0 +1,39 @@
+
+=================== SISTEMA (0 s)
+ProductName:		macOS
+ProductVersion:		15.8.3
+BuildVersion:		24H241
+x86_64
+Intel(R) Core(TM) i7-8700B CPU @ 3.20GHz
+4
+verified   CRC32 $5A25A4F2
+hdiutil: verify: checksum of "SayPlease.dmg" is VALID
+expected   CRC32 $5A25A4F2
+/dev/disk2          	                               	/Volumes/Say Please
+attach 0
+
+baixou em 169 s
+--- espia jogo
+grep: /tmp/espia.txt: No such file or directory
+awk: can't open file /tmp/espia.txt
+ source line number 1
+...
+awk: can't open file /tmp/espia.txt
+ source line number 1
+  PID  %CPU    RSS COMM
+  122  44.6  14972 /usr/libexec/opendirectoryd
+  730  31.7   2280 /usr/libexec/sysmond
+  150   7.7  60116 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  390   5.7  42348 /System/Library/CoreServices/ControlCenter.app/Contents/MacOS/ControlCenter
+  269   4.6  90700 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+ps: stdout: Broken pipe
+
+=================== REGISTROS (604 s)
+total 0
+drwxr-xr-x  3 runner  staff   96 Dec 31 12:26 .
+drwxr-xr-x  3 runner  staff   96 Dec 31 12:26 ..
+drwxr-xr-x  4 runner  staff  128 Dec 31 12:30 logs
+Say Please-2026-12-31-122701.ips
+Say Please-2026-12-31-123054.ips
+
+=================== FIM (604 s)
