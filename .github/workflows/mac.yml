@@ -2,7 +2,7 @@ name: teste do mac
 on:
   push:
     branches: [teste-mac]
-    paths: ['.github/workflows/mac.yml', 'mac.sh', 'SayPlease.dmg', 'mac-teste.zip']
+    paths: ['.github/workflows/mac.yml', 'mac.sh']
 permissions:
   contents: write
 jobs:
@@ -10,7 +10,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-15, macos-26, macos-15-intel]
+        os: [macos-15]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 25
     steps:
