@@ -1,0 +1,400 @@
+
+=================== SISTEMA (0 s)
+ProductName:		macOS
+ProductVersion:		26.7.3
+BuildVersion:		25G342
+arm64
+Apple M1 (Virtual)
+3
+verified   CRC32 $5A25A4F2
+hdiutil: verify: checksum of "SayPlease.dmg" is VALID
+expected   CRC32 $5A25A4F2
+/dev/disk7          	                               	/Volumes/Say Please
+attach 0
+pronto 103
+--- espia 40 s
+24:    2593 Thread_12850   DispatchQueue_1: com.apple.main-thread  (serial)
+106:    2593 Thread_12855   DispatchQueue_266: com.apple.MTLCompilerConnectionQueue  (serial)
+159:    2593 Thread_12866
+163:    2593 Thread_12881: com.apple.NSEventThread
+174:    2593 Thread_12910
+182:    2593 Thread_12911: WorkerThread 0
+190:    2593 Thread_12912: WorkerThread 1
+198:    2593 Thread_12913: WorkerThread 2
+206:    2593 Thread_13028   DispatchQueue_263: com.apple.MTLCompilerConnectionQueue  (serial)
+236:    2593 Thread_14336
+244:    2593 Thread_14416
+252:    2580 Thread_12997
+256:    13 Thread_12997   DispatchQueue_262: fscache update queue  (serial)
+Call graph:
+    2593 Thread_12850   DispatchQueue_1: com.apple.main-thread  (serial)
+    + 2593 start  (in dyld) + 6992  [0x18fc594e4]
+    +   2593 ???  (in Say Please)  load address 0x1022e0000 + 0x339dcc  [0x102619dcc]
+    +     2593 -[NSApplication run]  (in AppKit) + 368  [0x19451213c]
+    +       2593 -[NSApplication(NSEventRouting) nextEventMatchingMask:untilDate:inMode:dequeue:]  (in AppKit) + 72  [0x1950b4678]
+    +         2593 -[NSApplication(NSEventRouting) _nextEventMatchingEventMask:untilDate:inMode:dequeue:]  (in AppKit) + 688  [0x1950b496c]
+    +           2593 _DPSNextEvent  (in AppKit) + 576  [0x19451f084]
+    +             2593 _DPSBlockUntilNextEventMatchingListInMode  (in AppKit) + 228  [0x194bcb3d0]
+    +               2593 _BlockUntilNextEventMatchingListInMode  (in HIToolbox) + 48  [0x19d06a14c]
+    +                 2593 ReceiveNextEventCommon  (in HIToolbox) + 488  [0x19cee08bc]
+    +                   2593 RunCurrentEventLoopInMode  (in HIToolbox) + 320  [0x19cedd560]
+    +                     2593 _CFRunLoopRunSpecificWithOptions  (in CoreFoundation) + 532  [0x1901b3508]
+    +                       2593 __CFRunLoopRun  (in CoreFoundation) + 924  [0x1900e093c]
+    +                         2593 __CFRunLoopDoObservers  (in CoreFoundation) + 648  [0x1900e1290]
+    +                           2593 __CFRUNLOOP_IS_CALLING_OUT_TO_AN_OBSERVER_CALLBACK_FUNCTION__  (in CoreFoundation) + 36  [0x1900e1394]
+    +                             2593 ???  (in Say Please)  load address 0x1022e0000 + 0xd704  [0x1022ed704]
+    +                               2593 ???  (in Say Please)  load address 0x1022e0000 + 0x34ee04  [0x10262ee04]
+    +                                 2593 ???  (in Say Please)  load address 0x1022e0000 + 0x1c0168c  [0x103ee168c]
+    +                                   2593 ???  (in Say Please)  load address 0x1022e0000 + 0x1c017f4  [0x103ee17f4]
+    +                                     2593 ???  (in Say Please)  load address 0x1022e0000 + 0x1bd9b94  [0x103eb9b94]
+    +                                       2593 ???  (in Say Please)  load address 0x1022e0000 + 0x1bd588c  [0x103eb588c]
+    +                                         2593 ???  (in Say Please)  load address 0x1022e0000 + 0x3417f24  [0x1056f7f24]
+    +                                           2593 ???  (in Say Please)  load address 0x1022e0000 + 0x1bd3cd0  [0x103eb3cd0]
+    +                                             2593 ???  (in Say Please)  load address 0x1022e0000 + 0x771e44  [0x102a51e44]
+    +                                               2593 ???  (in Say Please)  load address 0x1022e0000 + 0x70ebd0  [0x1029eebd0]
+    +                                                 2593 ???  (in Say Please)  load address 0x1022e0000 + 0x1becc54  [0x103eccc54]
+    +                                                   2593 ???  (in Say Please)  load address 0x1022e0000 + 0x1bd9b94  [0x103eb9b94]
+    +                                                     2593 ???  (in Say Please)  load address 0x1022e0000 + 0x1bd588c  [0x103eb588c]
+    +                                                       2593 ???  (in Say Please)  load address 0x1022e0000 + 0x3417f24  [0x1056f7f24]
+    +                                                         2593 ???  (in Say Please)  load address 0x1022e0000 + 0x1bd3cd0  [0x103eb3cd0]
+    +                                                           2593 ???  (in Say Please)  load address 0x1022e0000 + 0x771e44  [0x102a51e44]
+    +                                                             2593 ???  (in Say Please)  load address 0x1022e0000 + 0x70ea40  [0x1029eea40]
+    +                                                               2593 ???  (in Say Please)  load address 0x1022e0000 + 0x316a220  [0x10544a220]
+    +                                                                 2593 ???  (in Say Please)  load address 0x1022e0000 + 0x34178c8  [0x1056f78c8]
+    +                                                                   2593 ???  (in Say Please)  load address 0x1022e0000 + 0x771e44  [0x102a51e44]
+    +                                                                     2593 ???  (in Say Please)  load address 0x1022e0000 + 0x70ea40  [0x1029eea40]
+    +                                                                       2593 ???  (in Say Please)  load address 0x1022e0000 + 0x316a220  [0x10544a220]
+    +                                                                         2593 ???  (in Say Please)  load address 0x1022e0000 + 0x34178c8  [0x1056f78c8]
+    +                                                                           2593 ???  (in Say Please)  load address 0x1022e0000 + 0x771e44  [0x102a51e44]
+    +                                                                             2593 ???  (in Say Please)  load address 0x1022e0000 + 0x70ea58  [0x1029eea58]
+    +                                                                               2593 ???  (in Say Please)  load address 0x1022e0000 + 0x316a220  [0x10544a220]
+    +                                                                                 2593 ???  (in Say Please)  load address 0x1022e0000 + 0x34178c8  [0x1056f78c8]
+    +                                                                                   2593 ???  (in Say Please)  load address 0x1022e0000 + 0x771e44  [0x102a51e44]
+    +                                                                                     2593 ???  (in Say Please)  load address 0x1022e0000 + 0x70ea58  [0x1029eea58]
+    +                                                                                       2593 ???  (in Say Please)  load address 0x1022e0000 + 0x316a220  [0x10544a220]
+    +                                                                                         2593 ???  (in Say Please)  load address 0x1022e0000 + 0x34178c8  [0x1056f78c8]
+    +                                                                                           2593 ???  (in Say Please)  load address 0x1022e0000 + 0x771e44  [0x102a51e44]
+    +                                                                                             2593 ???  (in Say Please)  load address 0x1022e0000 + 0x70ea58  [0x1029eea58]
+    +                                                                                               2593 ???  (in Say Please)  load address 0x1022e0000 + 0x316a220  [0x10544a220]
+    +                                                                                                 2593 ???  (in Say Please)  load address 0x1022e0000 + 0x34178c8  [0x1056f78c8]
+    +                                                                                                   2593 ???  (in Say Please)  load address 0x1022e0000 + 0x771e44  [0x102a51e44]
+    +                                                                                                     2593 ???  (in Say Please)  load address 0x1022e0000 + 0x70f4ec  [0x1029ef4ec]
+    +                                                                                                       2593 ???  (in Say Please)  load address 0x1022e0000 + 0x70ea40  [0x1029eea40]
+    +                                                                                                         2593 ???  (in Say Please)  load address 0x1022e0000 + 0x316a220  [0x10544a220]
+    +                                                                                                           2593 ???  (in Say Please)  load address 0x1022e0000 + 0x34178c8  [0x1056f78c8]
+    +                                                                                                             2593 ???  (in Say Please)  load address 0x1022e0000 + 0x771e44  [0x102a51e44
+    +                                                                                                               2593 ???  (in Say Please)  load address 0x1022e0000 + 0x70ea40  [0x1029eea
+    +                                                                                                                 2593 ???  (in Say Please)  load address 0x1022e0000 + 0x316a220  [0x1054
+    +                                                                                                                   2593 ???  (in Say Please)  load address 0x1022e0000 + 0x34178c8  [0x10
+    +                                                                                                                     2593 ???  (in Say Please)  load address 0x1022e0000 + 0x771e44  [0x1
+    +                                                                                                                       2593 ???  (in Say Please)  load address 0x1022e0000 + 0x70ea58  [0
+    +                                                                                                                         2593 ???  (in Say Please)  load address 0x1022e0000 + 0x316a220 
+    +                                                                                                                           2593 ???  (in Say Please)  load address 0x1022e0000 + 0x76b800
+    +                                                                                                                             2593 ???  (in Say Please)  load address 0x1022e0000 + 0x70ea
+    +                                                                                                                               2593 ???  (in Say Please)  load address 0x1022e0000 + 0x31
+    +                                                                                                                                 2593 ???  (in Say Please)  load address 0x1022e0000 + 0x
+    +                                                                                                                                   2593 ???  (in Say Please)  load address 0x1022e0000 + 
+    +                                                                                                                                     2593 ???  (in Say Please)  load address 0x1022e0000 
+    +                                                                                                                                       2593 ???  (in Say Please)  load address 0x1022e000
+    +                                                                                                                                         2593 ???  (in Say Please)  load address 0x1022e0
+    +                                                                                                                                           2593 ???  (in Say Please)  load address 0x1022
+    +                                                                                                                                             2593 ???  (in Say Please)  load address 0x10
+    +                                                                                                                                               2593 ???  (in Say Please)  load address 0x
+    +                                                                                                                                                 2593 ???  (in Say Please)  load address 
+cut: stdout: Broken pipe
+...
+Sort by top of stack, same collapsed (when >= 5):
+        __psynch_cvwait  (in libsystem_kernel.dylib)        15558
+        mach_msg2_trap  (in libsystem_kernel.dylib)        7773
+        __workq_kernreturn  (in libsystem_kernel.dylib)        5173
+        __semwait_signal  (in libsystem_kernel.dylib)        2593
+        __msync  (in libsystem_kernel.dylib)        13
+
+Binary Images:
+       0x1022e0000 -        0x1061b7537 +games.baitgames.sayplease (0.1.0 - 0.1.0) <4C4C448E-5555-3144-A1F4-0347B486F7D5> /tmp/*/Say Please.app/Contents/MacOS/Say Please
+       0x106a68000 -        0x106a7003f  libobjc-trampolines.dylib (951.7) <8F739519-3786-3F38-B345-8F19EC9579BD> /usr/lib/libobjc-trampolines.dylib
+       0x106d24000 -        0x106d39c63  com.apple.iokit.IOHIDLib (2.0.0 - 2.0.0) <15136B01-39C0-3054-AF1D-3557EE6FD6CE> /System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib
+       0x10f47c000 -        0x10f4d348b  com.apple.driver.AppleParavirtGPUMetalIOGPUFamily (64.5 - 64.5) <61A3E3F5-89FF-3D87-935F-422D61268EF5> /System/Library/Extensions/AppleParavirtGPUMetalIOGPUFamily.bundle/Contents/MacOS/AppleParavirtGPUMetalIOGPUFamily
+       0x10f64c000 -        0x10f77ebee +games.baitgames.sayplease.framework.libterrain.macos.release (1.0.0 - 1.0.0) <65F27416-F0DA-3EAC-8DB8-3C998F7E8086> /tmp/*/Say Please.app/Contents/Frameworks/libterrain.macos.release.framework/libterrain.macos.release
+       0x18fbb0000 -        0x18fc02b4b  libobjc.A.dylib (951.7) <74772A34-83D8-3B3B-82A0-B5678E177C8D> /usr/lib/libobjc.A.dylib
+       0x18fc03000 -        0x18fc38115  libdyld.dylib (1387.2) <41529082-1172-3CFC-8ADF-A682ABE693F8> /usr/lib/system/libdyld.dylib
+       0x18fc39000 -        0x18fcec523  dyld (1.0.0 - 1387.2) <57F4E7E7-A497-38BB-A3D2-A459C622460B> /usr/lib/dyld
+       0x18fced000 -        0x18fcf0228  libsystem_blocks.dylib (96) <974D6EDA-1213-3D11-B95D-267A66BADDCF> /usr/lib/system/libsystem_blocks.dylib
+       0x18fcf1000 -        0x18fd4555f  libxpc.dylib (3102.160.5.700.1) <4E6ADFFF-C2F0-3404-B820-46F7AE2554FF> /usr/lib/system/libxpc.dylib
+       0x18fd46000 -        0x18fd66a1f  libsystem_trace.dylib (1861.160.4.700.1) <CFC3D51E-6886-3520-9DCB-C11E276E416D> /usr/lib/system/libsystem_trace.dylib
+       0x18fd67000 -        0x18fe156b7  libcorecrypto.dylib (1922.160.10.700.1) <1AB30A65-3FE6-3A5A-9078-796D9D590B7C> /usr/lib/system/libcorecrypto.dylib
+       0x18fe16000 -        0x18fe66257  libsystem_malloc.dylib (812.160.5) <8CF02A42-BC33-38BF-B14A-FA9B13B3CA3F> /usr/lib/system/libsystem_malloc.dylib
+       0x18fe67000 -        0x18feae23f  libdispatch.dylib (1542.160.2) <7202DA41-6AF6-3268-9EA3-00013AF42D10> /usr/lib/system/libdispatch.dylib
+awk: write error on /dev/stdout
+ input record number 720, file /tmp/espia.txt
+ source line number 1
+  PID  %CPU    RSS COMM
+ 2973 100.0  91680 /System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+ 2972 100.0  91648 /System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+ 2766   2.5  29664 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+ 3230   1.3  24672 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+  114   1.1  32192 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds
+ps: stdout: Broken pipe
+--- espia 160 s
+24:    2042 Thread_12850   DispatchQueue_1: com.apple.main-thread  (serial)
+58:    2042 Thread_12855   DispatchQueue_263: com.apple.MTLCompilerConnectionQueue  (serial)
+78:    2042 Thread_12881: com.apple.NSEventThread
+89:    2042 Thread_12910
+97:    2042 Thread_12911: WorkerThread 0
+3028:    2042 Thread_12912: WorkerThread 1
+5928:    2042 Thread_12913: WorkerThread 2
+8982:    2042 Thread_14336
+8990:    2042 Thread_14416
+8998:    2042 Thread_17028
+9002:    2042 Thread_17761   DispatchQueue_266: com.apple.MTLCompilerConnectionQueue  (serial)
+9039:    2039 Thread_13028
+9043:    3 Thread_13028   DispatchQueue_262: fscache update queue  (serial)
+Call graph:
+    2042 Thread_12850   DispatchQueue_1: com.apple.main-thread  (serial)
+    + 2042 start  (in dyld) + 6992  [0x18fc594e4]
+    +   2042 ???  (in Say Please)  load address 0x1022e0000 + 0x339dcc  [0x102619dcc]
+    +     2042 -[NSApplication run]  (in AppKit) + 368  [0x19451213c]
+    +       2042 -[NSApplication(NSEventRouting) nextEventMatchingMask:untilDate:inMode:dequeue:]  (in AppKit) + 72  [0x1950b4678]
+    +         2042 -[NSApplication(NSEventRouting) _nextEventMatchingEventMask:untilDate:inMode:dequeue:]  (in AppKit) + 688  [0x1950b496c]
+    +           2042 _DPSNextEvent  (in AppKit) + 576  [0x19451f084]
+    +             2042 _DPSBlockUntilNextEventMatchingListInMode  (in AppKit) + 228  [0x194bcb3d0]
+    +               2042 _BlockUntilNextEventMatchingListInMode  (in HIToolbox) + 48  [0x19d06a14c]
+    +                 2042 ReceiveNextEventCommon  (in HIToolbox) + 488  [0x19cee08bc]
+    +                   2042 RunCurrentEventLoopInMode  (in HIToolbox) + 320  [0x19cedd560]
+    +                     2042 _CFRunLoopRunSpecificWithOptions  (in CoreFoundation) + 532  [0x1901b3508]
+    +                       2042 __CFRunLoopRun  (in CoreFoundation) + 924  [0x1900e093c]
+    +                         2042 __CFRunLoopDoObservers  (in CoreFoundation) + 648  [0x1900e1290]
+    +                           2042 __CFRUNLOOP_IS_CALLING_OUT_TO_AN_OBSERVER_CALLBACK_FUNCTION__  (in CoreFoundation) + 36  [0x1900e1394]
+    +                             2042 ???  (in Say Please)  load address 0x1022e0000 + 0xd704  [0x1022ed704]
+    +                               2042 ???  (in Say Please)  load address 0x1022e0000 + 0x34ef20  [0x10262ef20]
+    +                                 2042 ???  (in Say Please)  load address 0x1022e0000 + 0x28f09f4  [0x104bd09f4]
+    +                                   2042 ???  (in Say Please)  load address 0x1022e0000 + 0x285c0d0  [0x104b3c0d0]
+    +                                     2042 ???  (in Say Please)  load address 0x1022e0000 + 0x2859e7c  [0x104b39e7c]
+    +                                       2042 ???  (in Say Please)  load address 0x1022e0000 + 0x285993c  [0x104b3993c]
+    +                                         2042 ???  (in Say Please)  load address 0x1022e0000 + 0x28d6e14  [0x104bb6e14]
+    +                                           2042 ???  (in Say Please)  load address 0x1022e0000 + 0x28dc4ac  [0x104bbc4ac]
+    +                                             2042 ???  (in Say Please)  load address 0x1022e0000 + 0x2a785f0  [0x104d585f0]
+    +                                               2042 ???  (in Say Please)  load address 0x1022e0000 + 0x2bd30a0  [0x104eb30a0]
+    +                                                 2042 ???  (in Say Please)  load address 0x1022e0000 + 0x2bda41c  [0x104eba41c]
+    +                                                   2042 ???  (in Say Please)  load address 0x1022e0000 + 0x2be7830  [0x104ec7830]
+    +                                                     2042 ???  (in Say Please)  load address 0x1022e0000 + 0x2bfbe88  [0x104edbe88]
+    +                                                       2042 ???  (in Say Please)  load address 0x1022e0000 + 0x2bfbd08  [0x104edbd08]
+    +                                                         2042 ???  (in Say Please)  load address 0x1022e0000 + 0x2a87370  [0x104d67370]
+    +                                                           2042 ???  (in Say Please)  load address 0x1022e0000 + 0x34524d0  [0x1057324d0]
+    +                                                             2042 std::condition_variable::wait(std::unique_lock<std::mutex>&)  (in libc++.1.dylib) + 32  [0x18ff3a858]
+    +                                                               2042 _pthread_cond_wait  (in libsystem_pthread.dylib) + 980  [0x190025128]
+    +                                                                 2042 __psynch_cvwait  (in libsystem_kernel.dylib) + 8  [0x18ffe450c]
+    2042 Thread_12855   DispatchQueue_263: com.apple.MTLCompilerConnectionQueue  (serial)
+    + 2042 start_wqthread  (in libsystem_pthread.dylib) + 8  [0x19001fc10]
+    +   2042 _pthread_wqthread  (in libsystem_pthread.dylib) + 292  [0x190020ec0]
+    +     2042 _dispatch_workloop_worker_thread  (in libdispatch.dylib) + 720  [0x18fe7b734]
+    +       2042 _dispatch_root_queue_drain_deferred_wlh  (in libdispatch.dylib) + 284  [0x18fe7be34]
+    +         2042 _dispatch_lane_invoke  (in libdispatch.dylib) + 448  [0x18fe71b64]
+    +           2042 _dispatch_lane_serial_drain  (in libdispatch.dylib) + 740  [0x18fe71030]
+    +             2042 _dispatch_client_callout  (in libdispatch.dylib) + 16  [0x18fe824b0]
+    +               2042 _dispatch_block_async_invoke2  (in libdispatch.dylib) + 148  [0x18fe77f04]
+    +                 2042 invocation function for block in MTLCompilerScheduler::createBlockWithData(std::shared_ptr<MTLSchedulerRequest>)  (in Metal) + 48  [0x19c834dd8]
+    +                   2042 _dispatch_block_invoke_direct  (in libdispatch.dylib) + 284  [0x18fe6d714]
+    +                     2042 _dispatch_client_callout  (in libdispatch.dylib) + 16  [0x18fe824b0]
+    +                       2042 invocation function for block in MTLSchedulerRequest::generateXPCBlock(qos_class_t, int)  (in Metal) + 1088  [0x19c86ab10]
+    +                         2042 xpc_connection_send_message_with_reply_sync  (in libxpc.dylib) + 284  [0x18fcfceb0]
+    +                           2042 dispatch_mach_send_with_result_and_wait_for_reply  (in libdispatch.dylib) + 60  [0x18fe84004]
+    +                             2042 _dispatch_mach_send_and_wait_for_reply  (in libdispatch.dylib) + 548  [0x18fe83c64]
+    +                               2042 mach_msg  (in libsystem_kernel.dylib) + 24  [0x18ffe0fc0]
+    +                                 2042 mach_msg_overwrite  (in libsystem_kernel.dylib) + 480  [0x18ffe99c0]
+    +                                   2042 mach_msg2_internal  (in libsystem_kernel.dylib) + 76  [0x18fff35a4]
+    +                                     2042 mach_msg2_trap  (in libsystem_kernel.dylib) + 8  [0x18ffe0c34]
+    2042 Thread_12881: com.apple.NSEventThread
+    + 2042 thread_start  (in libsystem_pthread.dylib) + 8  [0x19001fc1c]
+    +   2042 _pthread_start  (in libsystem_pthread.dylib) + 136  [0x190024c58]
+    +     2042 _NSEventThread  (in AppKit) + 184  [0x194640cac]
+    +       2042 _CFRunLoopRunSpecificWithOptions  (in CoreFoundation) + 532  [0x1901b3508]
+    +         2042 __CFRunLoopRun  (in CoreFoundation) + 1188  [0x1900e0a44]
+    +           2042 __CFRunLoopServiceMachPort  (in CoreFoundation) + 160  [0x1900e2158]
+    +             2042 mach_msg  (in libsystem_kernel.dylib) + 24  [0x18ffe0fc0]
+    +               2042 mach_msg_overwrite  (in libsystem_kernel.dylib) + 480  [0x18ffe99c0]
+    +                 2042 mach_msg2_internal  (in libsystem_kernel.dylib) + 76  [0x18fff35a4]
+    +                   2042 mach_msg2_trap  (in libsystem_kernel.dylib) + 8  [0x18ffe0c34]
+    2042 Thread_12910
+    + 2042 thread_start  (in libsystem_pthread.dylib) + 8  [0x19001fc1c]
+    +   2042 _pthread_start  (in libsystem_pthread.dylib) + 136  [0x190024c58]
+    +     2042 ???  (in Say Please)  load address 0x1022e0000 + 0x1317d78  [0x1035f7d78]
+    +       2042 ???  (in Say Please)  load address 0x1022e0000 + 0x303495c  [0x10531495c]
+    +         2042 std::condition_variable::wait(std::unique_lock<std::mutex>&)  (in libc++.1.dylib) + 32  [0x18ff3a858]
+    +           2042 _pthread_cond_wait  (in libsystem_pthread.dylib) + 980  [0x190025128]
+    +             2042 __psynch_cvwait  (in libsystem_kernel.dylib) + 8  [0x18ffe450c]
+    2042 Thread_12911: WorkerThread 0
+cut: stdout: Broken pipe
+...
+Sort by top of stack, same collapsed (when >= 5):
+        __psynch_cvwait  (in libsystem_kernel.dylib)        6126
+        mach_msg2_trap  (in libsystem_kernel.dylib)        6125
+        __workq_kernreturn  (in libsystem_kernel.dylib)        4081
+        __semwait_signal  (in libsystem_kernel.dylib)        2042
+        _platform_memmove  (in libsystem_platform.dylib)        327
+        _xzm_free  (in libsystem_malloc.dylib)        281
+        _platform_memcmp  (in libsystem_platform.dylib)        272
+        _platform_memset  (in libsystem_platform.dylib)        127
+        _xzm_xzone_malloc  (in libsystem_malloc.dylib)        115
+        <deduplicated_symbol>  (in libsystem_malloc.dylib)        58
+        malloc_type_malloc  (in libsystem_malloc.dylib)        55
+        _free  (in libsystem_malloc.dylib)        51
+        ???  (in Say Please)  load address 0x1022e0000 + 0x14169a8  [0x1036f69a8]        49
+        ???  (in Say Please)  load address 0x1022e0000 + 0x83cc5c  [0x102b1cc5c]        48
+        ???  (in Say Please)  load address 0x1022e0000 + 0x141685c  [0x1036f685c]        42
+        ???  (in Say Please)  load address 0x1022e0000 + 0x14837f8  [0x1037637f8]        41
+        _qsort  (in libsystem_c.dylib)        39
+        ???  (in Say Please)  load address 0x1022e0000 + 0x86acb4  [0x102b4acb4]        37
+        ???  (in Say Please)  load address 0x1022e0000 + 0x141d290  [0x1036fd290]        35
+        ???  (in Say Please)  load address 0x1022e0000 + 0x13da800  [0x1036ba800]        34
+        ???  (in Say Please)  load address 0x1022e0000 + 0x83cbf0  [0x102b1cbf0]        34
+awk: write error on /dev/stdout
+ input record number 9678, file /tmp/espia.txt
+ source line number 1
+  PID  %CPU    RSS COMM
+ 2972 100.0  93744 /System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+ 2973 100.0  93424 /System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+ 2962  64.7 1323216 /tmp/t/Say Please.app/Contents/MacOS/Say Please
+ 1028   2.5  41008 /var/folders/td/609dj45d7gl546wl1mn7dsbh0000gn/T/provjobd1597101258
+ 6558   0.5  32736 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+ps: stdout: Broken pipe
+--- espia 440 s
+24:    1825 Thread_12850   DispatchQueue_1: com.apple.main-thread  (serial)
+57:    1825 Thread_<multiple>   DispatchQueue_266: com.apple.MTLCompilerConnectionQueue  (serial)
+89:    1825 Thread_12855   DispatchQueue_263: com.apple.MTLCompilerConnectionQueue  (serial)
+134:    1825 Thread_12881: com.apple.NSEventThread
+145:    1825 Thread_12910
+153:    1825 Thread_12911: WorkerThread 0
+168:    1825 Thread_12912: WorkerThread 1
+223:    1825 Thread_12913: WorkerThread 2
+238:    1825 Thread_13028
+242:    1825 Thread_14336
+250:    1825 Thread_14416
+258:    1772 Thread_17028
+262:    29 Thread_<multiple>   DispatchQueue_262: fscache update queue  (serial)
+273:    24 Thread_17761
+Call graph:
+    1825 Thread_12850   DispatchQueue_1: com.apple.main-thread  (serial)
+    + 1825 start  (in dyld) + 6992  [0x18fc594e4]
+    +   1825 ???  (in Say Please)  load address 0x1022e0000 + 0x339dcc  [0x102619dcc]
+    +     1825 -[NSApplication run]  (in AppKit) + 368  [0x19451213c]
+    +       1825 -[NSApplication(NSEventRouting) nextEventMatchingMask:untilDate:inMode:dequeue:]  (in AppKit) + 72  [0x1950b4678]
+    +         1825 -[NSApplication(NSEventRouting) _nextEventMatchingEventMask:untilDate:inMode:dequeue:]  (in AppKit) + 688  [0x1950b496c]
+    +           1825 _DPSNextEvent  (in AppKit) + 576  [0x19451f084]
+    +             1825 _DPSBlockUntilNextEventMatchingListInMode  (in AppKit) + 228  [0x194bcb3d0]
+    +               1825 _BlockUntilNextEventMatchingListInMode  (in HIToolbox) + 48  [0x19d06a14c]
+    +                 1825 ReceiveNextEventCommon  (in HIToolbox) + 488  [0x19cee08bc]
+    +                   1825 RunCurrentEventLoopInMode  (in HIToolbox) + 320  [0x19cedd560]
+    +                     1825 _CFRunLoopRunSpecificWithOptions  (in CoreFoundation) + 532  [0x1901b3508]
+    +                       1825 __CFRunLoopRun  (in CoreFoundation) + 924  [0x1900e093c]
+    +                         1825 __CFRunLoopDoObservers  (in CoreFoundation) + 648  [0x1900e1290]
+    +                           1825 __CFRUNLOOP_IS_CALLING_OUT_TO_AN_OBSERVER_CALLBACK_FUNCTION__  (in CoreFoundation) + 36  [0x1900e1394]
+    +                             1825 ???  (in Say Please)  load address 0x1022e0000 + 0xd704  [0x1022ed704]
+    +                               1825 ???  (in Say Please)  load address 0x1022e0000 + 0x34ef20  [0x10262ef20]
+    +                                 1825 ???  (in Say Please)  load address 0x1022e0000 + 0x28f09f4  [0x104bd09f4]
+    +                                   1825 ???  (in Say Please)  load address 0x1022e0000 + 0x285c0d0  [0x104b3c0d0]
+    +                                     1825 ???  (in Say Please)  load address 0x1022e0000 + 0x2859e7c  [0x104b39e7c]
+    +                                       1825 ???  (in Say Please)  load address 0x1022e0000 + 0x285993c  [0x104b3993c]
+    +                                         1825 ???  (in Say Please)  load address 0x1022e0000 + 0x28d6e14  [0x104bb6e14]
+    +                                           1825 ???  (in Say Please)  load address 0x1022e0000 + 0x28dc4ac  [0x104bbc4ac]
+    +                                             1825 ???  (in Say Please)  load address 0x1022e0000 + 0x2a785f0  [0x104d585f0]
+    +                                               1825 ???  (in Say Please)  load address 0x1022e0000 + 0x2bd3ec8  [0x104eb3ec8]
+    +                                                 1825 ???  (in Say Please)  load address 0x1022e0000 + 0x2bca544  [0x104eaa544]
+    +                                                   1825 ???  (in Say Please)  load address 0x1022e0000 + 0x2bc2cb8  [0x104ea2cb8]
+    +                                                     1825 ???  (in Say Please)  load address 0x1022e0000 + 0x2bee204  [0x104ece204]
+    +                                                       1825 ???  (in Say Please)  load address 0x1022e0000 + 0x2bea04c  [0x104eca04c]
+    +                                                         1825 ???  (in Say Please)  load address 0x1022e0000 + 0x3451338  [0x105731338]
+    +                                                           1825 std::condition_variable::wait(std::unique_lock<std::mutex>&)  (in libc++.1.dylib) + 32  [0x18ff3a858]
+    +                                                             1825 _pthread_cond_wait  (in libsystem_pthread.dylib) + 980  [0x190025128]
+    +                                                               1825 __psynch_cvwait  (in libsystem_kernel.dylib) + 8  [0x18ffe450c]
+    1825 Thread_<multiple>   DispatchQueue_266: com.apple.MTLCompilerConnectionQueue  (serial)
+    + 1825 start_wqthread  (in libsystem_pthread.dylib) + 8  [0x19001fc10]
+    +   1825 _pthread_wqthread  (in libsystem_pthread.dylib) + 292  [0x190020ec0]
+    +     1825 _dispatch_workloop_worker_thread  (in libdispatch.dylib) + 720  [0x18fe7b734]
+    +       1825 _dispatch_root_queue_drain_deferred_wlh  (in libdispatch.dylib) + 284  [0x18fe7be34]
+    +         1825 _dispatch_lane_invoke  (in libdispatch.dylib) + 448  [0x18fe71b64]
+    +           1825 _dispatch_lane_serial_drain  (in libdispatch.dylib) + 740  [0x18fe71030]
+    +             1825 _dispatch_client_callout  (in libdispatch.dylib) + 16  [0x18fe824b0]
+    +               1825 _dispatch_block_async_invoke2  (in libdispatch.dylib) + 148  [0x18fe77f04]
+    +                 1825 invocation function for block in MTLCompilerScheduler::createBlockWithData(std::shared_ptr<MTLSchedulerRequest>)  (in Metal) + 48  [0x19c834dd8]
+    +                   1825 _dispatch_block_invoke_direct  (in libdispatch.dylib) + 284  [0x18fe6d714]
+    +                     1825 _dispatch_client_callout  (in libdispatch.dylib) + 16  [0x18fe824b0]
+    +                       1824 invocation function for block in MTLSchedulerRequest::generateXPCBlock(qos_class_t, int)  (in Metal) + 1088  [0x19c86ab10]
+    +                       ! 1824 xpc_connection_send_message_with_reply_sync  (in libxpc.dylib) + 284  [0x18fcfceb0]
+    +                       !   1824 dispatch_mach_send_with_result_and_wait_for_reply  (in libdispatch.dylib) + 60  [0x18fe84004]
+    +                       !     1824 _dispatch_mach_send_and_wait_for_reply  (in libdispatch.dylib) + 548  [0x18fe83c64]
+    +                       !       1824 mach_msg  (in libsystem_kernel.dylib) + 24  [0x18ffe0fc0]
+    +                       !         1824 mach_msg_overwrite  (in libsystem_kernel.dylib) + 480  [0x18ffe99c0]
+    +                       !           1824 mach_msg2_internal  (in libsystem_kernel.dylib) + 76  [0x18fff35a4]
+    +                       !             1824 mach_msg2_trap  (in libsystem_kernel.dylib) + 8  [0x18ffe0c34]
+    +                       1 invocation function for block in MTLSchedulerRequest::generateXPCBlock(qos_class_t, int)  (in Metal) + 2040  [0x19c86aec8]
+    +                         1 invocation function for block in MTLCompilerScheduler::buildRequest(unsigned int, std::shared_ptr<MTLCompilerRequest>, bool, objc_object*, void (MTLCompilerEr
+    +                           1 invocation function for block in initLibraryContainerWithRequestToArchive(id<MTLDeviceSPI>, MTLLibraryContainer*, MTLLibraryRequestData const&, MTLHashKey, 
+    +                             1 MultiLevelCacheBase::addElement(MTLHashKey const&, void const*, unsigned long)  (in Metal) + 80  [0x19c6e1b70]
+    +                               1 MTLCompilerFSCache::addElement(MTLUINT256_t, void const*, unsigned long)  (in Metal) + 248  [0x19c6ce658]
+    +                                 1 fscache_insert_and_retain  (in libCoreFSCache.dylib) + 1316  [0x235d8695c]
+    +                                   1 write_edit  (in libCoreFSCache.dylib) + 88  [0x235d88b28]
+    +                                     1 fflush  (in libsystem_c.dylib) + 112  [0x18fec21a4]
+    +                                       1 __sflush  (in libsystem_c.dylib) + 232  [0x18fec2304]
+    +                                         1 _swrite  (in libsystem_c.dylib) + 108  [0x18fec4264]
+    +                                           1 __swrite  (in libsystem_c.dylib) + 24  [0x18fee2ba4]
+    +                                             1 __write_nocancel  (in libsystem_kernel.dylib) + 8  [0x18ffe4be4]
+    1825 Thread_12855   DispatchQueue_263: com.apple.MTLCompilerConnectionQueue  (serial)
+    + 1825 start_wqthread  (in libsystem_pthread.dylib) + 8  [0x19001fc10]
+    +   1825 _pthread_wqthread  (in libsystem_pthread.dylib) + 292  [0x190020ec0]
+    +     1825 _dispatch_workloop_worker_thread  (in libdispatch.dylib) + 720  [0x18fe7b734]
+    +       1825 _dispatch_root_queue_drain_deferred_wlh  (in libdispatch.dylib) + 284  [0x18fe7be34]
+    +         1825 _dispatch_lane_invoke  (in libdispatch.dylib) + 448  [0x18fe71b64]
+    +           1825 _dispatch_lane_serial_drain  (in libdispatch.dylib) + 740  [0x18fe71030]
+    +             1825 _dispatch_client_callout  (in libdispatch.dylib) + 16  [0x18fe824b0]
+    +               1825 _dispatch_block_async_invoke2  (in libdispatch.dylib) + 148  [0x18fe77f04]
+cut: stdout: Broken pipe
+...
+Sort by top of stack, same collapsed (when >= 5):
+        __psynch_cvwait  (in libsystem_kernel.dylib)        10241
+        mach_msg2_trap  (in libsystem_kernel.dylib)        5471
+        __workq_kernreturn  (in libsystem_kernel.dylib)        3621
+        __semwait_signal  (in libsystem_kernel.dylib)        1825
+        kevent_id  (in libsystem_kernel.dylib)        709
+        __msync  (in libsystem_kernel.dylib)        29
+
+Binary Images:
+       0x1022e0000 -        0x1061b7537 +games.baitgames.sayplease (0.1.0 - 0.1.0) <4C4C448E-5555-3144-A1F4-0347B486F7D5> /tmp/*/Say Please.app/Contents/MacOS/Say Please
+       0x106a68000 -        0x106a7003f  libobjc-trampolines.dylib (951.7) <8F739519-3786-3F38-B345-8F19EC9579BD> /usr/lib/libobjc-trampolines.dylib
+       0x106d24000 -        0x106d39c63  com.apple.iokit.IOHIDLib (2.0.0 - 2.0.0) <15136B01-39C0-3054-AF1D-3557EE6FD6CE> /System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib
+       0x10f47c000 -        0x10f4d348b  com.apple.driver.AppleParavirtGPUMetalIOGPUFamily (64.5 - 64.5) <61A3E3F5-89FF-3D87-935F-422D61268EF5> /System/Library/Extensions/AppleParavirtGPUMetalIOGPUFamily.bundle/Contents/MacOS/AppleParavirtGPUMetalIOGPUFamily
+       0x10f64c000 -        0x10f77ebee +games.baitgames.sayplease.framework.libterrain.macos.release (1.0.0 - 1.0.0) <65F27416-F0DA-3EAC-8DB8-3C998F7E8086> /tmp/*/Say Please.app/Contents/Frameworks/libterrain.macos.release.framework/libterrain.macos.release
+       0x18fbb0000 -        0x18fc02b4b  libobjc.A.dylib (951.7) <74772A34-83D8-3B3B-82A0-B5678E177C8D> /usr/lib/libobjc.A.dylib
+       0x18fc03000 -        0x18fc38115  libdyld.dylib (1387.2) <41529082-1172-3CFC-8ADF-A682ABE693F8> /usr/lib/system/libdyld.dylib
+       0x18fc39000 -        0x18fcec523  dyld (1.0.0 - 1387.2) <57F4E7E7-A497-38BB-A3D2-A459C622460B> /usr/lib/dyld
+       0x18fced000 -        0x18fcf0228  libsystem_blocks.dylib (96) <974D6EDA-1213-3D11-B95D-267A66BADDCF> /usr/lib/system/libsystem_blocks.dylib
+       0x18fcf1000 -        0x18fd4555f  libxpc.dylib (3102.160.5.700.1) <4E6ADFFF-C2F0-3404-B820-46F7AE2554FF> /usr/lib/system/libxpc.dylib
+       0x18fd46000 -        0x18fd66a1f  libsystem_trace.dylib (1861.160.4.700.1) <CFC3D51E-6886-3520-9DCB-C11E276E416D> /usr/lib/system/libsystem_trace.dylib
+       0x18fd67000 -        0x18fe156b7  libcorecrypto.dylib (1922.160.10.700.1) <1AB30A65-3FE6-3A5A-9078-796D9D590B7C> /usr/lib/system/libcorecrypto.dylib
+       0x18fe16000 -        0x18fe66257  libsystem_malloc.dylib (812.160.5) <8CF02A42-BC33-38BF-B14A-FA9B13B3CA3F> /usr/lib/system/libsystem_malloc.dylib
+awk: write error on /dev/stdout
+ input record number 725, file /tmp/espia.txt
+ source line number 1
+  PID  %CPU    RSS COMM
+ 2973 100.0  93440 /System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+ 2972 100.0  92992 /System/Library/Frameworks/Metal.framework/Versions/A/XPCServices/MTLCompilerService.xpc/Contents/MacOS/MTLCompilerService
+15487   7.4 103296 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/PlugIns/CacheDeleteExtension.appex/Contents/MacOS/CacheDeleteExtension
+  424   2.9  27552 /System/Library/PrivateFrameworks/AXAssetLoader.framework/Support/axassetsd
+  179   2.0  39472 /usr/libexec/mobileassetd
+ps: stdout: Broken pipe
+mac.sh: line 33:  2962 Terminated: 15          "$J" --audio-driver Dummy --resolution 1280x720 -- --sem-save --robo=1 --missao=cidade_grande --fotos=4,12,25 > /tmp/robo.txt 2>&1
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+Metal 4.0 - Forward+ - Using Device #0: Apple - Apple Paravirtual device (Apple5)
+TERRAIN3D 384 x 384 pontos em 4408 ms
+CIDADE fora: 232 casas, 11583 ms
+
+=================== REGISTROS (741 s)
+total 0
+drwxr-xr-x   6 runner  staff   192 Dec 31 12:33 .
+drwxr-xr-x   3 runner  staff    96 Dec 31 12:31 ..
+drwxr-xr-x   5 runner  staff   160 Dec 31 12:33 jogo
+drwxr-xr-x   5 runner  staff   160 Dec 31 12:33 logs
+drwxr-xr-x  72 runner  staff  2304 Dec 31 12:33 shader_cache
+drwxr-xr-x   2 runner  staff    64 Dec 31 12:33 vulkan
+
+=================== FIM (741 s)
