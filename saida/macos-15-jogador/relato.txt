@@ -1,0 +1,150 @@
+
+=================== SISTEMA (0 s)
+ProductName:		macOS
+ProductVersion:		15.8.3
+BuildVersion:		24H241
+arm64
+Apple M1 (Virtual)
+3
+verified   CRC32 $5A25A4F2
+hdiutil: verify: checksum of "SayPlease.dmg" is VALID
+expected   CRC32 $5A25A4F2
+/dev/disk5          	                               	/Volumes/Say Please
+attach 0
+
+baixou em 45 s
+--- espia jogo
+24:    2640 Thread_8639   DispatchQueue_1: com.apple.main-thread  (serial)
+49:    2640 Thread_8691
+57:    2640 Thread_8693: WorkerThread 0
+81:    2640 Thread_8694: WorkerThread 1
+106:    2640 Thread_8695: WorkerThread 2
+147:    2640 Thread_8699: com.apple.NSEventThread
+158:    2640 Thread_8772: caulk.messenger.shared:17
+165:    2640 Thread_8773: caulk.messenger.shared:high
+172:    2640 Thread_8791: caulk::deferred_logger
+179:    2640 Thread_8792: com.apple.audio.IOThread.client
+241:    2640 Thread_8810
+249:    2640 Thread_20925
+Call graph:
+    2640 Thread_8639   DispatchQueue_1: com.apple.main-thread  (serial)
+    + 2640 start  (in dyld) + 6076  [0x181b52b98]
+    +   2640 ???  (in Say Please)  load address 0x1027fc000 + 0x339dcc  [0x102b35dcc]
+    +     2640 -[NSApplication run]  (in AppKit) + 480  [0x185ef6be4]
+    +       2640 -[NSApplication(NSEventRouting) _nextEventMatchingEventMask:untilDate:inMode:dequeue:]  (in AppKit) + 688  [0x1868a25cc]
+    +         2640 _DPSNextEvent  (in AppKit) + 684  [0x185f03a34]
+    +           2640 _BlockUntilNextEventMatchingListInModeWithFilter  (in HIToolbox) + 76  [0x18dc19484]
+    +             2640 ReceiveNextEventCommon  (in HIToolbox) + 676  [0x18da8e4e8]
+    +               2640 RunCurrentEventLoopInMode  (in HIToolbox) + 324  [0x18da8b27c]
+    +                 2640 CFRunLoopRunSpecific  (in CoreFoundation) + 572  [0x181fdd368]
+    +                   2640 __CFRunLoopRun  (in CoreFoundation) + 944  [0x181fddda0]
+    +                     2640 __CFRunLoopDoObservers  (in CoreFoundation) + 536  [0x181fde690]
+    +                       2640 __CFRUNLOOP_IS_CALLING_OUT_TO_AN_OBSERVER_CALLBACK_FUNCTION__  (in CoreFoundation) + 36  [0x181fde7a8]
+    +                         2640 ???  (in Say Please)  load address 0x1027fc000 + 0xd704  [0x102809704]
+    +                           2640 ???  (in Say Please)  load address 0x1027fc000 + 0x34ef20  [0x102b4af20]
+    +                             2640 ???  (in Say Please)  load address 0x1027fc000 + 0x28f0988  [0x1050ec988]
+    +                               2640 ???  (in Say Please)  load address 0x1027fc000 + 0x28e2db8  [0x1050dedb8]
+    +                                 2640 ???  (in Say Please)  load address 0x1027fc000 + 0x28d15bc  [0x1050cd5bc]
+    +                                   2640 ???  (in Say Please)  load address 0x1027fc000 + 0x2b8caf8  [0x105388af8]
+    +                                     2640 ???  (in Say Please)  load address 0x1027fc000 + 0x2b2da10  [0x105329a10]
+    +                                       2640 ???  (in Say Please)  load address 0x1027fc000 + 0x2bfc5f4  [0x1053f85f4]
+    +                                         2640 std::recursive_mutex::lock()  (in libc++.1.dylib) + 16  [0x181e25570]
+    +                                           2640 _pthread_mutex_firstfit_lock_slow  (in libsystem_pthread.dylib) + 220  [0x181eee840]
+    +                                             2640 _pthread_mutex_firstfit_lock_wait  (in libsystem_pthread.dylib) + 84  [0x181ef0e14]
+    +                                               2640 __psynch_mutexwait  (in libsystem_kernel.dylib) + 8  [0x181eb489c]
+    2640 Thread_8691
+    + 2640 thread_start  (in libsystem_pthread.dylib) + 8  [0x181eeeb80]
+    +   2640 _pthread_start  (in libsystem_pthread.dylib) + 136  [0x181ef3bc8]
+    +     2640 ???  (in Say Please)  load address 0x1027fc000 + 0x1317d78  [0x103b13d78]
+    +       2640 ???  (in Say Please)  load address 0x1027fc000 + 0x303495c  [0x10583095c]
+    +         2640 std::condition_variable::wait(std::unique_lock<std::mutex>&)  (in libc++.1.dylib) + 32  [0x181e24268]
+    +           2640 _pthread_cond_wait  (in libsystem_pthread.dylib) + 984  [0x181ef409c]
+    +             2640 __psynch_cvwait  (in libsystem_kernel.dylib) + 8  [0x181eb53cc]
+    2640 Thread_8693: WorkerThread 0
+    + 2640 thread_start  (in libsystem_pthread.dylib) + 8  [0x181eeeb80]
+    +   2640 _pthread_start  (in libsystem_pthread.dylib) + 136  [0x181ef3bc8]
+    +     2640 ???  (in Say Please)  load address 0x1027fc000 + 0x1317d78  [0x103b13d78]
+    +       2640 ???  (in Say Please)  load address 0x1027fc000 + 0x34500a0  [0x105c4c0a0]
+    +         2640 ???  (in Say Please)  load address 0x1027fc000 + 0x344f66c  [0x105c4b66c]
+    +           2640 ???  (in Say Please)  load address 0x1027fc000 + 0x3097d7c  [0x105893d7c]
+    +             2640 ???  (in Say Please)  load address 0x1027fc000 + 0x30957e4  [0x1058917e4]
+    +               2640 ???  (in Say Please)  load address 0x1027fc000 + 0x3089d9c  [0x105885d9c]
+    +                 2640 ???  (in Say Please)  load address 0x1027fc000 + 0x30957e4  [0x1058917e4]
+    +                   2640 ???  (in Say Please)  load address 0x1027fc000 + 0x3079570  [0x105875570]
+    +                     2640 ???  (in Say Please)  load address 0x1027fc000 + 0x30762f8  [0x1058722f8]
+    +                       2640 ???  (in Say Please)  load address 0x1027fc000 + 0x3414cf0  [0x105c10cf0]
+    +                         2640 ???  (in Say Please)  load address 0x1027fc000 + 0x3414fe4  [0x105c10fe4]
+    +                           2640 ???  (in Say Please)  load address 0x1027fc000 + 0xe5f93c  [0x10365b93c]
+    +                             2640 ???  (in Say Please)  load address 0x1027fc000 + 0xe5fa38  [0x10365ba38]
+    +                               2640 ???  (in Say Please)  load address 0x1027fc000 + 0x253f074  [0x104d3b074]
+    +                                 2640 ???  (in Say Please)  load address 0x1027fc000 + 0x28f582c  [0x1050f182c]
+    +                                   2640 ???  (in Say Please)  load address 0x1027fc000 + 0x2be99cc  [0x1053e59cc]
+    +                                     2640 ???  (in Say Please)  load address 0x1027fc000 + 0x2a883a0  [0x1052843a0]
+    +                                       2640 std::recursive_mutex::lock()  (in libc++.1.dylib) + 16  [0x181e25570]
+    +                                         2640 _pthread_mutex_firstfit_lock_slow  (in libsystem_pthread.dylib) + 220  [0x181eee840]
+    +                                           2640 _pthread_mutex_firstfit_lock_wait  (in libsystem_pthread.dylib) + 84  [0x181ef0e14]
+    +                                             2640 __psynch_mutexwait  (in libsystem_kernel.dylib) + 8  [0x181eb489c]
+    2640 Thread_8694: WorkerThread 1
+    + 2640 thread_start  (in libsystem_pthread.dylib) + 8  [0x181eeeb80]
+    +   2640 _pthread_start  (in libsystem_pthread.dylib) + 136  [0x181ef3bc8]
+    +     2640 ???  (in Say Please)  load address 0x1027fc000 + 0x1317d78  [0x103b13d78]
+    +       2640 ???  (in Say Please)  load address 0x1027fc000 + 0x34500a0  [0x105c4c0a0]
+    +         2640 ???  (in Say Please)  load address 0x1027fc000 + 0x344f66c  [0x105c4b66c]
+    +           2640 ???  (in Say Please)  load address 0x1027fc000 + 0x3097d7c  [0x105893d7c]
+    +             2640 ???  (in Say Please)  load address 0x1027fc000 + 0x30957e4  [0x1058917e4]
+    +               2640 ???  (in Say Please)  load address 0x1027fc000 + 0x3089d9c  [0x105885d9c]
+    +                 2640 ???  (in Say Please)  load address 0x1027fc000 + 0x30957e4  [0x1058917e4]
+    +                   2640 ???  (in Say Please)  load address 0x1027fc000 + 0x3079570  [0x105875570]
+    +                     2640 ???  (in Say Please)  load address 0x1027fc000 + 0x30762f8  [0x1058722f8]
+    +                       2640 ???  (in Say Please)  load address 0x1027fc000 + 0x3414cf0  [0x105c10cf0]
+    +                         2640 ???  (in Say Please)  load address 0x1027fc000 + 0x3414fe4  [0x105c10fe4]
+    +                           2640 ???  (in Say Please)  load address 0x1027fc000 + 0xe5f93c  [0x10365b93c]
+    +                             2640 ???  (in Say Please)  load address 0x1027fc000 + 0xe5fa38  [0x10365ba38]
+    +                               2640 ???  (in Say Please)  load address 0x1027fc000 + 0x253f074  [0x104d3b074]
+cut: stdout: Broken pipe
+...
+Sort by top of stack, same collapsed (when >= 5):
+        __psynch_cvwait  (in libsystem_kernel.dylib)        7920
+        __psynch_mutexwait  (in libsystem_kernel.dylib)        7920
+        semaphore_wait_trap  (in libsystem_kernel.dylib)        7920
+        __workq_kernreturn  (in libsystem_kernel.dylib)        2640
+        mach_msg2_trap  (in libsystem_kernel.dylib)        2640
+        semaphore_wait_signal_trap  (in libsystem_kernel.dylib)        2618
+
+Binary Images:
+       0x1027fc000 -        0x1066d3537 +games.baitgames.sayplease (0.1.0 - 0.1.0) <4C4C448E-5555-3144-A1F4-0347B486F7D5> /Applications/Say Please.app/Contents/MacOS/Say Please
+       0x107050000 -        0x10705803f  libobjc-trampolines.dylib (940.4) <55C325B0-66BA-3C80-9E1D-66E03DB01B45> /usr/lib/libobjc-trampolines.dylib
+       0x113f04000 -        0x113f19ffb  com.apple.iokit.IOHIDLib (2.0.0 - 2.0.0) <9CC02E18-9173-3A7A-914B-E27531F4798E> /System/Library/Extensions/IOHIDFamily.kext/Contents/PlugIns/IOHIDLib.plugin/Contents/MacOS/IOHIDLib
+       0x113f4c000 -        0x113f9819b  com.apple.driver.AppleParavirtGPUMetalIOGPUFamily (40.8 - 40.8) <EDFB5181-3320-3AF2-BAC2-B2229C439A3F> /System/Library/Extensions/AppleParavirtGPUMetalIOGPUFamily.bundle/Contents/MacOS/AppleParavirtGPUMetalIOGPUFamily
+       0x114bec000 -        0x114d1ebee +games.baitgames.sayplease.framework.libterrain.macos.release (1.0.0 - 1.0.0) <65F27416-F0DA-3EAC-8DB8-3C998F7E8086> /Applications/Say Please.app/Contents/Frameworks/libterrain.macos.release.framework/libterrain.macos.release
+       0x116688000 -        0x1167c105b  com.apple.audio.units.Components (1.14 - 1.14) <C2A47DA3-ACF6-31A5-8B41-BCD6F2BEFE71> /System/Library/Components/CoreAudio.component/Contents/MacOS/CoreAudio
+       0x117234000 -        0x11723b223  com.apple.GameController.KeyboardAndMouseSupport (12.6.1) <C3BBB6E1-0BCE-38A7-83A5-BC326EDEEBEC> /System/Library/Frameworks/GameController.framework/Versions/A/Resources/KeyboardAndMouseSupport.bundle/Contents/MacOS/KeyboardAndMouseSupport
+       0x181af8000 -        0x181b4b8c3  libobjc.A.dylib (940.4) <B2301EC8-BFAE-329D-889D-3A3C247A3C34> /usr/lib/libobjc.A.dylib
+       0x181b4c000 -        0x181be7597  dyld (1.0.0 - 1286.12) <A1EE9680-226E-3DBA-A14C-8C93EEA2E129> /usr/lib/dyld
+       0x181be8000 -        0x181beb168  libsystem_blocks.dylib (96) <FFD241C6-CD72-374B-85DB-641978DE5EDA> /usr/lib/system/libsystem_blocks.dylib
+       0x181bec000 -        0x181c3697f  libxpc.dylib (2894.140.12.706.1) <D3682603-AC67-3242-82EB-1226B435BFF4> /usr/lib/system/libxpc.dylib
+       0x181c37000 -        0x181c5287f  libsystem_trace.dylib (1643.120.5) <464A597C-198A-3079-8DBF-B73462BF4538> /usr/lib/system/libsystem_trace.dylib
+       0x181c53000 -        0x181cf1487  libcorecrypto.dylib (1736.140.2.700.3) <E587FB57-9876-3730-99F4-7638C1708892> /usr/lib/system/libcorecrypto.dylib
+awk: write error on /dev/stdout
+ input record number 441, file /tmp/espia.txt
+ source line number 1
+  PID  %CPU    RSS COMM
+  397  17.6  32352 /System/Library/PrivateFrameworks/IDS.framework/identityservicesd.app/Contents/MacOS/identityservicesd
+  130  11.4  19696 /usr/libexec/dasd
+  165   9.1  44080 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  473   4.8  17184 /System/Library/Frameworks/Contacts.framework/Support/contactsd
+  355   3.5  20864 /usr/libexec/UserEventAgent
+ps: stdout: Broken pipe
+
+=================== REGISTROS (468 s)
+--- /Users/runner/Library/Application Support/Godot/app_userdata/Arena Mecha/quadros.txt
+total 0
+drwxr-xr-x   7 runner  staff   224 Dec 31 12:32 .
+drwxr-xr-x   3 runner  staff    96 Dec 31 12:31 ..
+drwxr-xr-x   5 runner  staff   160 Dec 31 12:32 jogo
+drwxr-xr-x   4 runner  staff   128 Dec 31 12:32 logs
+-rw-r--r--   1 runner  staff     0 Dec 31 12:32 quadros.txt
+drwxr-xr-x  72 runner  staff  2304 Dec 31 12:31 shader_cache
+drwxr-xr-x   2 runner  staff    64 Dec 31 12:31 vulkan
+
+=================== FIM (468 s)
